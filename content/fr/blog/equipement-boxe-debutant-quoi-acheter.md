@@ -2,7 +2,7 @@
 title: "Équipement de boxe pour débutant : quoi acheter, et ce qui peut attendre"
 description: "Gants, bandes, protège-dents, casque, coquille, chaussures : ce qu'il faut acheter pour débuter la boxe, à quel moment, et ce que tu peux garder pour plus tard."
 date: 2026-11-07T08:00:00+01:00
-lastmod: 2026-11-17T08:00:00+01:00
+lastmod: 2026-12-10T08:00:00+01:00
 categories: ["Équipements"]
 tags: ["équipement", "débutant", "gants de boxe", "protections"]
 image: "/images/blog/equipement-boxe-debutant-quoi-acheter.webp"
@@ -84,7 +84,7 @@ Elle ne protège de rien, mais elle coûte peu, tient dans un sac et sert à l'�
 
 Le sparring, c'est l'assaut d'entraînement face à un partenaire. C'est à ce moment que l'équipement change vraiment, et ton entraîneur te dira quand t'y mettre.
 
-- **Le casque** protège le crâne, le front, les joues et les oreilles. Il doit être bien ajusté et laisser une bonne visibilité. Essaie-le si tu peux : un casque qui bouge ou qui cache la vue gêne plus qu'il ne protège.
+- **Le casque** protège le crâne, le front, les joues et les oreilles. Il doit être bien ajusté et laisser une bonne visibilité. Essaie-le si tu peux : un casque qui bouge ou qui cache la vue gêne plus qu'il ne protège{{< lien-si-publie slug="casque-de-boxe-lequel-choisir-barre-nasale" avant=". Notre guide du " ancre="casque de boxe" apres=" compare les modèles ouverts, intégraux et à barre nasale" >}}.
 - **La coquille** protège des coups bas. Elle fait partie de l'équipement exigé en compétition, et elle est conseillée dès le sparring.
 - **Le protège-poitrine** est fortement conseillé aux femmes pour le sparring.
 - **Des gants plus rembourrés**, en général 14 à 16 oz, pour ménager ton partenaire.
