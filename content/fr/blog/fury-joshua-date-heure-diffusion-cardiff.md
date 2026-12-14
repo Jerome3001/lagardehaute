@@ -4,7 +4,7 @@ seoTitle: "Fury-Joshua : heure, diffusion et enjeux du combat"
 seoDescription: "Fury-Joshua le 11 décembre à Cardiff : vers 2 h du matin en France, en direct sur Netflix. Palmarès, carte complète et enjeux du combat."
 description: "Tyson Fury contre Anthony Joshua, le vendredi 11 décembre 2026 au Principality Stadium de Cardiff : heure en France, diffusion sur Netflix, carte, palmarès et enjeux d'un combat attendu depuis des années."
 date: 2026-12-07T08:00:00+01:00
-lastmod: 2026-12-07T08:00:00+01:00
+lastmod: 2026-12-14T08:00:00+01:00
 categories: ["Actus"]
 tags: ["Fury", "Joshua", "poids lourds", "Cardiff", "Netflix", "avant-combat"]
 image: "/images/blog/fury-joshua-date-heure-diffusion-cardiff.webp"
@@ -28,6 +28,10 @@ faq:
 ---
 
 C'est le combat que la boxe britannique attend depuis plus de dix ans. Tyson Fury et Anthony Joshua, deux anciens champions du monde des poids lourds, se retrouvent enfin face à face le **vendredi 11 décembre 2026** au Principality Stadium de Cardiff. Il n'y a plus de ceinture unifiée à la clé, seulement la ceinture « super » de la WBA, mais l'enjeu est surtout ailleurs : savoir lequel des deux sortira de la plus grande rivalité de sa génération avec le dernier mot. Voici la date, l'heure en France, la diffusion, la carte et ce qu'il faut savoir avant la soirée.
+
+{{< encadre titre="Le résultat" >}}
+Anthony Joshua a battu Tyson Fury par décision majoritaire (116-112, 116-112 et 114-114) et pris la ceinture WBA « super » des poids lourds. Bakole a battu Wilder par arrêt à la troisième reprise. {{< lien-si-publie slug="fury-joshua-resultat-cartons-cardiff" avant="Retrouve le " ancre="compte rendu complet du combat" apres=", avec le déroulé et les chiffres." >}}
+{{< /encadre >}}
 
 > **À retenir**
 >

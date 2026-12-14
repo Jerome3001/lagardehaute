@@ -2,7 +2,7 @@
 title: "Calendrier de la boxe : les grandes affiches jusqu'à Noël 2026"
 description: "Kabayel-Hysa, Fury-Joshua, Bivol-Smith : les grandes affiches annoncées jusqu'à fin décembre 2026, avec dates, lieux et diffuseurs, et les résultats de Canelo-Mbilli et Dubois-Wardley 2."
 date: 2026-10-17T13:00:00+02:00
-lastmod: 2026-11-03T10:03:00+01:00
+lastmod: 2026-12-14T08:00:00+01:00
 categories: ["Actus"]
 tags: ["calendrier", "affiches", "actualité"]
 image: "/images/blog/calendrier-boxe-affiches-octobre-decembre-2026.webp"
@@ -26,6 +26,10 @@ Les calendriers de la boxe changent vite : une affiche annoncée peut bouger, ê
 {{< encadre titre="À vérifier avant de se lever la nuit" >}}
 Les diffuseurs listés sont ceux annoncés pour les marchés anglo-saxons. Les droits varient selon les pays, et plusieurs événements n'avaient pas encore d'horaire ni de carte complète à la date du relevé.
 {{< /encadre >}}
+
+## Fury-Joshua : Joshua prend la ceinture WBA « super »
+
+Le **vendredi 11 décembre** à Cardiff, Anthony Joshua a battu Tyson Fury par décision majoritaire (116-112, 116-112 et 114-114) et pris la ceinture WBA « super » des poids lourds. En co-vedette, Martin Bakole a mis Deontay Wilder hors de combat à la troisième reprise. {{< lien-si-publie slug="fury-joshua-resultat-cartons-cardiff" avant="Notre compte rendu détaille le " ancre="résultat de Fury-Joshua" apres=", le déroulé et les chiffres du combat." >}}
 
 ## Canelo-Mbilli : Canelo reprend la ceinture WBC
 
