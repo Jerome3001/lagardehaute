@@ -2,7 +2,7 @@
 title: "Boxe française (savate) : règles, coups, gants de couleur et différences avec la boxe anglaise"
 description: "Boxe française : assaut ou combat, coups de pied et de poing autorisés, cibles, gants de couleur, équipement, et ce qui la distingue de la boxe anglaise."
 date: 2026-11-21T08:00:00+01:00
-lastmod: 2026-11-21T08:00:00+01:00
+lastmod: 2026-12-17T08:00:00+01:00
 categories: ["Sports de combat"]
 tags: ["boxe française", "savate", "pieds-poings", "règles"]
 image: "/images/blog/boxe-francaise-savate-regles-gants-de-couleur.webp"
@@ -115,7 +115,7 @@ Les tireurs sont répartis en huit catégories de poids par sexe, sur le même p
 ## Boxe française, boxe anglaise, kickboxing : ce qui change
 
 - **Face à la boxe anglaise :** les poings sont les mêmes, mais la savate ajoute les pieds, la chaussure et l'assaut. La distance de garde est plus longue, puisqu'un coup de pied porte plus loin qu'un direct.
-- **Face au muay thaï :** la boxe thaïlandaise frappe avec les tibias, les genoux et les coudes, et autorise le corps à corps. Tout cela est interdit en savate, où l'on frappe avec la chaussure et à distance.
+- **Face au muay thaï :** la boxe thaïlandaise frappe avec les tibias, les genoux et les coudes, et autorise le corps à corps. Tout cela est interdit en savate, où l'on frappe avec la chaussure et à distance.{{< lien-si-publie slug="muay-thai-regles-coups-autorises-boxe-anglaise" avant=" Ses règles sont détaillées dans notre article sur " ancre="la boxe thaï" apres="." >}}
 - **Face au kickboxing :** les deux mêlent pieds et poings, mais la savate se pratique chaussée, avec des coups de pied propres à sa technique comme le revers et le coup de pied bas, et des règles qui empêchent de boxer seulement avec les poings.
 
 Tu hésites encore entre plusieurs disciplines ? Notre guide [boxe, muay thaï, MMA : par où commencer]({{< relref "boxe-muay-thai-mma-par-ou-commencer" >}}) compare les sports de combat les plus pratiqués.

@@ -2,7 +2,7 @@
 title: "Boxe, muay thaï, MMA : par où commencer ?"
 description: "Ce qui est autorisé dans chaque discipline, comment se déroule un combat, comment choisir sa salle : le guide pour choisir son premier sport de combat."
 date: 2026-10-17T11:30:00+02:00
-lastmod: 2026-10-24T12:00:00+02:00
+lastmod: 2026-12-17T08:00:00+01:00
 categories: ["Sports de combat"]
 tags: ["boxe anglaise", "muay thaï", "MMA", "débuter"]
 image: "/images/blog/boxe-muay-thai-mma-par-ou-commencer.webp"
@@ -45,7 +45,7 @@ Surnommé « l'art des huit membres », le muay thaï combine les coups de poing
 
 Les combats professionnels se disputent en cinq reprises de trois minutes, avec deux minutes de repos en Thaïlande, parfois une minute et demie en Europe. Un arbitre et trois juges décident du résultat. Les juges notent chaque reprise sur 10, en regardant la technique, la précision, la puissance et l'effet de chaque coup, la défense, la combativité et l'offensive.
 
-Le muay thaï a aussi ses rituels : avant le combat, le boxeur peut accomplir le *wai khru*, hommage à ses maîtres et à ses parents, et porter le *mongkon*, bandeau sacré posé par son entraîneur. Les boxeurs étrangers adaptent ou omettent ce rituel.
+Le muay thaï a aussi ses rituels : avant le combat, le boxeur peut accomplir le *wai khru*, hommage à ses maîtres et à ses parents, et porter le *mongkon*, bandeau sacré posé par son entraîneur. Les boxeurs étrangers adaptent ou omettent ce rituel.{{< lien-si-publie slug="muay-thai-regles-coups-autorises-boxe-anglaise" avant=" Pour le détail des coups, des interdits et de la notation, vois notre article sur " ancre="les règles de la boxe thaï" apres="." >}}
 
 ## Le kickboxing et la boxe américaine
 
